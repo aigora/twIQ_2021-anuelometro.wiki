@@ -42,11 +42,25 @@ La primera decisión que debe tomar el usuario, es la de decidir su nombre y el 
 
 A continuación te pedirá dónde deseas asentarte. En función de la localización tendrás un crecimiento u otro. 
 
+[EJEMPLO]
+![asentamiento](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/asentamiento.PNG)
+
 La primera acción que realizará el jugador como emperador será mandar a algunos de sus súbditos en busca de recursos, en función de cuantos mande,  obtendrá recursos en diferentes cantidades; aunque cabe destacar que si mandase un número inadecuado de personas, podría perder parte de sus recursos, o incluso la partida entera.
 
+[EJEMPLO 1]
+![EXP1](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Exp1.PNG)
+[EJEMPLO 2]
+![EXP2](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/exp2.PNG)
+ 
 Tras esto, el jugador se ve obligado a empezar a tomar decisiones más complicadas.
 Si te asentaste en la costa, tendrás suficientes recursos (o debería tenerlos) para crear un barco y mandar a una tripulación en busca de más recursos. Si decides crear el barco, este partirá, y en función de una variable aleatoria, obtendrás beneficios como recursos, madera metal o alimentos, o incluso una alianza con otro imperio vecino; aunque también puede salir mal y que el barco no regrese nunca, perdiendo a toda la tripulación y el dinero y recursos invertidos. 
 Si por lo contrario elegiste asentarte en la meseta o en la cordillera, se te planteará otra situación. En ella, unos individuos sin identificar, se acercan a la muralla que rodea tu joven imperio, con intenciones desconocidas. Resultan ser diplomáticos del imperio alfa.
+[Sección del esquema que correspondería a esta parte del juego]
+
+[COSTA] 
+![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/1111.png)
+[MESETA Y CORDILLERA]
+![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/2222.png)
 
 En función de si han forjado la alianza o no tendrán más posibilidades de ganar las siguientes guerras en base a otra variable aleatoria. Antes de comenzar la guerra, de nuevo se le ofrecerá al jugador ir en busca de recursos o en caso contrario no enviar a nadie. Esto será importante, debido a que en función de la población que este posea, además de otros recursos, el jugador puede quedarse sin algún recurso y perder directamente la partida. La primera batalla será contra el imperio Beta, en función a una variable aleatoria pueden suceder varias cosas, rendición del enemigo, victoria aplastante, victoria con pérdidas en el ejercito o la destrucción total de las tropas aliadas. Si el jugador gana esta batalla, tendrá la posibilidad de conquistar el territorio del imperio derrotado, pero esto le puede llevar también a ser emboscado por la alianza del ejercito Delta y el Omega, los cuales se alían contra el jugador dando así comienzo a la batalla final. Nuevamente, en base a una variable aleatoria se decidirá el destino del jugador, pudiendo ganar, perder o incluso habiendo ganado, sufrir un amotinamiento por parte de sus generales debido a la pérdida de tropas.
 
