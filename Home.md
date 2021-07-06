@@ -2,18 +2,45 @@ WIKI EGO
 
 EGO es un RPG de un solo jugador basado en conquistar todo el territorio que tengas a tu alcance. Para empezar, el programa se ejecuta dándote varias opciones: empezar juego, salir, ver créditos o pausar el sistema.
 
- ![Menu SALIR](file:///C:/Users/arubi/OneDrive/Escritorio/UPM/PROGRAMACION/PROYECTO/Proyecto-Progra-FAB/twIQ_2021-anuelometro/FOTOS/Menu%20SALIR.PNG)
+[EMPEZAR]
 
-![Menu EMPEZAR](file:///C:/Users/arubi/OneDrive/Escritorio/UPM/PROGRAMACION/CAPTURAS%20EGO/Menu%20EMPEZAR.PNG)
+![Menu EMPEZAR](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Menu%20EMPEZAR.PNG)
+
+[PAUSA]
+![Menu PAUSA](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Menu%20PAUSA.PNG)
+[CREDITOS]
+
+![Menu CREDITOS](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Menu%20CREDITOS.PNG)
+[SALIR]
+
+![Menu SALIR](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Menu%20SALIR.PNG)
 
 Tras esto, si el jugador desease continuar, se le preguntará si tienes alguna partida guardada. 
 Si la respuesta es un sí, entonces te dará la opción de cargar la partida, tendrás varios
 perfiles (5 concretamente, numerados del 0 al 4) donde guardar tus datos. Estos se guardan en un fichero externo al programa, lo que permite que se pueda seguir jugando desde la misma zona, aún habiendo cerrado el programa. 
 
-Si escoges no, simplemente guiará para que tengas tu propio perfil. En ambos casos, lo siguiente que se hace es preguntarte si has jugado alguna vez o si quieres un breve resumen. En la introducción te preguntará como deseas que se refiera a ti el programa y como deseas llamar a tu imperio. 
+[EJEMPLO]
+![Cargamos una partida ya iniciada](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/CargaPartida.PNG)
+(El usuario afirma ser el jugador número 0, asique leemos el archivo correspondiente, y cargamos los datos necesarios para seguir la partida por donde la dejó la última vez).
 
-Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. 
-A continuación te pedirá dónde deseas asentarte, en función de la localización tendrás un crecimiento u otro. 
+En el caso de que no tenga un perfil asignado, te hará escoger uno de los 5 perfiles, para que podamos guardar los datos en el, y empezar a jugar. Es necesario destacar que al asignar un perfil a un jugador nuevo, este se vacía, perdiendo los datos de su anterior usuario.
+
+
+En ambos casos, lo siguiente que se hace es preguntarte si has jugado alguna vez o si quieres un breve resumen. En la introducción te preguntará como deseas que se refiera a ti el programa y como deseas llamar a tu imperio. 
+![CrearPartida](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/CrearPartida.PNG)
+(El usuario afirma no tener un perfil asignado, así que se le asigna uno, y la variable partepartida, a la que le corresponde ejecutar solo las partes que no se han jugado todavía, se iguala a 0 y se comienza desde el principio.)
+
+Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila.
+
+[historial.txt]
+![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto.PNG)
+
+La primera decisión que debe tomar el usuario, es la de decidir su nombre y el de su imperio. Entre que decide uno u otro, se le preguntará si necesita un repaso de como funciona el juego. 
+
+[EJEMPLO]
+![nombres y explicación](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/Nombres%20y%20explicaci%C3%B3n.png)
+
+A continuación te pedirá dónde deseas asentarte. En función de la localización tendrás un crecimiento u otro. 
 
 La primera acción que realizará el jugador como emperador será mandar a algunos de sus súbditos en busca de recursos, en función de cuantos mande,  obtendrá recursos en diferentes cantidades; aunque cabe destacar que si mandase un número inadecuado de personas, podría perder parte de sus recursos, o incluso la partida entera.
 
