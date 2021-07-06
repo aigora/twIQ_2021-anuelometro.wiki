@@ -33,7 +33,7 @@ En ambos casos, lo siguiente que se hace es preguntarte si has jugado alguna vez
 Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila.
 
 [historial.txt]
-![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto.PNG)
+![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto2.PNG)
 
 La primera decisión que debe tomar el usuario, es la de decidir su nombre y el de su imperio. Entre que decide uno u otro, se le preguntará si necesita un repaso de como funciona el juego. 
 
