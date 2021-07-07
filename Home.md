@@ -28,9 +28,9 @@ En el caso de que no tenga un perfil asignado, te hará escoger uno de los 5 per
 
 En ambos casos, lo siguiente que se hace es preguntarte si has jugado alguna vez o si quieres un breve resumen. En la introducción te preguntará como deseas que se refiera a ti el programa y como deseas llamar a tu imperio. 
 ![CrearPartida](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/CrearPartida.PNG)
-(El usuario afirma no tener un perfil asignado, así que se le asigna uno, y la variable partepartida, a la que le corresponde ejecutar solo las partes que no se han jugado todavía, se iguala a 0 y se comienza desde el principio.)
+(El usuario afirma no tener un perfil asignado, así que se le asigna uno, y la variable _partepartida_, a la que le corresponde ejecutar solo las partes que no se han jugado todavía, se iguala a 0 y se comienza desde el principio.)
 
-Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila.
+Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila., que corresponde con el número del perfil al que se le asignan esos valores. Por ello el usuario no debe abrir ese archivo para comprobar sus avances, y por eso mismo creamos otro fichero llamado _decisiones.txt_, en el que hace un resumen de como ha ido la última partida que se ha jugado.
 
 [historial.txt]
 ![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto2.PNG)
