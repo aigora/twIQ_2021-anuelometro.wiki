@@ -24,9 +24,7 @@ perfiles (5 concretamente, numerados del 0 al 4) donde guardar tus datos. Estos 
 (El usuario afirma ser el jugador número 0, asique leemos el archivo correspondiente, y cargamos los datos necesarios para seguir la partida por donde la dejó la última vez).
 
 En el caso de que no tenga un perfil asignado, te hará escoger uno de los 5 perfiles, para que podamos guardar los datos en el, y empezar a jugar. Es necesario destacar que al asignar un perfil a un jugador nuevo, este se vacía, perdiendo los datos de su anterior usuario.
-
-
-En ambos casos, lo siguiente que se hace es preguntarte si has jugado alguna vez o si quieres un breve resumen. En la introducción te preguntará como deseas que se refiera a ti el programa y como deseas llamar a tu imperio. 
+ 
 ![CrearPartida](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/CrearPartida.PNG)
 (El usuario afirma no tener un perfil asignado, así que se le asigna uno, y la variable _partepartida_, a la que le corresponde ejecutar solo las partes que no se han jugado todavía, se iguala a 0 y se comienza desde el principio.)
 
