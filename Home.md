@@ -30,7 +30,8 @@ perfiles (5 concretamente, numerados del 0 al 4) donde guardar tus datos. Estos 
 
 * Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila., que corresponde con el número del perfil al que se le asignan esos valores. Por ello el usuario no debe abrir ese archivo para comprobar sus avances, y por eso mismo creamos otro fichero llamado _decisiones.txt_, en el que hace un resumen de como ha ido la última partida que se ha jugado.
 
-[historial.txt]
+**_[historial.txt]_**
+
 ![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto2.PNG)
 
 * La primera decisión que debe tomar el usuario, es la de decidir su nombre y el de su imperio. Entre que decide uno u otro, se le preguntará si necesita un repaso de como funciona el juego. 
