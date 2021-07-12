@@ -28,7 +28,8 @@ perfiles (5 concretamente, numerados del 0 al 4) donde guardar tus datos. Estos 
 ![CrearPartida](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/CrearPartida.PNG)
 -(El usuario afirma no tener un perfil asignado, así que se le asigna uno, y la variable _partepartida_, a la que le corresponde ejecutar solo las partes que no se han jugado todavía, se iguala a 0 y se comienza desde el principio.)
 
-* Toda esta información se irá guardando en un fichero por si deseas abandonar la partida y cargarla más tarde, al igual que los recursos que hayas logrado almacenar. El fichero tiene una forma determinada que es necesario que mantenga para que el programa funcione correctamente, sobre todo el número inicial de cada fila., que corresponde con el número del perfil al que se le asignan esos valores. Por ello el usuario no debe abrir ese archivo para comprobar sus avances, y por eso mismo creamos otro fichero llamado _decisiones.txt_, en el que hace un resumen de como ha ido la última partida que se ha jugado.
+* Toda la información que el usuario aporte, al igual que los avances del imperio y el valor de las variables, se irán guardando en un fichero por si deseas abandonar la partida y cargarla más tarde. El fichero tiene una forma determinada que es necesario mantener para que el programa funcione correctamente, sobre todo el número inicial de cada fila; que corresponde con el número del perfil al que se le asignan esos valores. Por ello el usuario no debería abrir el archivo con el fin de comprobar sus avances. 
+* Para ello mismo se creó otro fichero llamado _decisiones.txt_, en el que hace un resumen de como ha ido la última partida que se ha jugado.
 
 **_[historial.txt]_**
 
@@ -59,6 +60,8 @@ Si te asentaste en la costa, tendrás suficientes recursos (o debería tenerlos)
 * Si por lo contrario elegiste asentarte en la meseta o en la cordillera, se te planteará otra situación. En ella, unos individuos sin identificar, se acercan a la muralla que rodea tu joven imperio, con intenciones desconocidas. Resultan ser diplomáticos del imperio alfa.
 [Sección del esquema que correspondería a esta parte del juego]
 
+`[Representación esquemática de las alianzas al llegar a las guerras]`
+
 `[COSTA] `
 
 ![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/1111.png)
@@ -69,9 +72,9 @@ Si te asentaste en la costa, tendrás suficientes recursos (o debería tenerlos)
 
 En función de si han forjado la alianza o no tendrán más posibilidades de ganar las siguientes guerras en base a otra variable aleatoria. Antes de comenzar la guerra, de nuevo se le ofrecerá al jugador ir en busca de recursos o en caso contrario no enviar a nadie. Esto será importante, debido a que en función de la población que este posea, además de otros recursos, el jugador puede quedarse sin algún recurso y perder directamente la partida. La primera batalla será contra el imperio Beta, en función a una variable aleatoria pueden suceder varias cosas, rendición del enemigo, victoria aplastante, victoria con pérdidas en el ejercito o la destrucción total de las tropas aliadas. Si el jugador gana esta batalla, tendrá la posibilidad de conquistar el territorio del imperio derrotado, pero esto le puede llevar también a ser emboscado por la alianza del ejercito Delta y el Omega, los cuales se alían contra el jugador dando así comienzo a la batalla final. Nuevamente, en base a una variable aleatoria se decidirá el destino del jugador, pudiendo ganar, perder o incluso habiendo ganado, sufrir un amotinamiento por parte de sus generales debido a la pérdida de tropas.
 
-`[Representación esquemática de las alianzas al llegar a las guerras]`
+**_[Esquema explicativo de como se pueden desarrollar las guerras durante la etapa final del juego]_**
 
-![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/esquema%20funciones2.png)
+![guerras](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/guerras.png)
 
 -(Este modelo de progreso, no se eligió al azar. Tiene una serie de ventajas que permiten al usuario tener una experiencia de juego plena, sin que los programadores tengan que separar en exceso las ramas de la historia, ya que eso conllevaría un aumento significativo en las líneas de código).
 
@@ -81,8 +84,10 @@ En función de si han forjado la alianza o no tendrán más posibilidades de gan
 * En cuanto al estilo con el que se ha decidido programar el código, se puede decir que ante todo se ha intentado mantener el orden en un programa que ciertamente es bastante lioso por la cantidad de ramas que se abren  al jugar. Y como somos conscientes de ello, decidimos que el código se organizaría de esta manera: 
 ## FUNCIONES
 Están separadas en las que narran la historia (episodios) y en las funciones necesarias para que tanto estos como el resto del programa funcionen. Todas están definidas entre el _struct _y el _main_, y redactadas en la parte final del código. Prácticamente la única funcionalidad que no está fuera del _main_, en forma de función, es el menú inicial; que aunque a priori pueda parecer realmente largo y complejo, en realidad tiene ese aspecto por la funcionalidad de guardar partida y continuarla, que conceptualmente no es excesivamente compleja, pero la ejecución se complica un poco. Existen unas excepciones en los episodios, que son el caso de los número 2 y 4, que son los más sencillos yo requieren de una función específica. 
-[Esquema explicativo de como se estructuran las 1825 líneas del código]
-![esquema explicativo del código](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/esquema%20funciones.jpg)
+
+**_[Esquema explicativo de como está estructurado el código del juego (programa.c)]_**
+
+![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/esquema%20funciones2.png)
 
 ## FORMATO DE IMPRESIÓN 
 Somos conscientes de que es mucho texto el que hay que leer cuando se juega a EGO, y por eso hemos tratado de implementar un lenguaje común tanto para el código, como para lo que se imprime por pantalla. Lo más importante son las tabulaciones (en pantalla), para que el usuario pueda, de un vistazo, encontrar donde estaba leyendo antes de que se actualizase el texto.
