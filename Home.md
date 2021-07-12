@@ -1,6 +1,11 @@
 # WIKI EGO
 
-* EGO es un RPG de un solo jugador basado en conquistar todo el territorio que tengas a tu alcance. Para empezar, el programa se ejecuta dándote varias opciones: empezar juego, salir, ver créditos o pausar el sistema.
+### Descripción rápida del juego
+--------------------------------------------------------------------------------------------------------------------
+* EGO es un RPG (role-playing game) de un solo jugador, basado en conquistar todo El Continente, la tierra donde empieza la aventura del imperio fundado por el jugador. En el momento de crear tu imperio, el usuario se podrá asentar en diversas zonas, lo que condicionará su futuro económico, político y social. Existen varios imperios cercanos al del protagonista, y todas las decisiones que el emperador tome deben estar dirigidas a absorber o superar estos imperios.  
+--------------------------------------------------------------------------------------------------------------------
+
+* Al abrir el programa, se ejecuta un menú que ofrece varias opciones: `empezar` juego, `salir` del juego , ver `créditos` o `pausar` el juego:
 
 **_[EMPEZAR]_**
 
