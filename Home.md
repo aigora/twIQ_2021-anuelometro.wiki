@@ -40,6 +40,8 @@ perfiles (5 concretamente, numerados del 0 al 4) donde guardar tus datos. Estos 
 
 ![historial.txt](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/historial.foto2.PNG)
 
+-(Como ya se ha mencionado más arriba, el primer número corresponde al número del perfil, y es el único número que se mantiene constante independientemente de las partidas que pasen. El resto de números corresponden a información personal de cada partida, como el nombre del emperador, el nombre del imperio, el valor de las variables cuando se cerró el programa, o algunas variables concretas que son necesarias para conservar información aunque el programa se cierre; como la variable _unidos_ , que es una variable entera cuyo valor representa si el imperio protagonista tiene algún tipo de alianza con otros imperios)
+
 * La primera decisión que debe tomar el usuario, es la de decidir su nombre y el de su imperio. Entre que decide uno u otro, se le preguntará si necesita un repaso de como funciona el juego. 
 
 **_[EJEMPLO]_**
