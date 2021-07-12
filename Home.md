@@ -1,5 +1,5 @@
-# WIKI EGO
-
+# WIKI E.G.O.
+             (E.G.O ------> Empires Global Offencive)
 ### Descripción rápida del juego
 --------------------------------------------------------------------------------------------------------------------
 * EGO es un RPG (role-playing game) de un solo jugador, basado en conquistar todo El Continente, la tierra donde empieza la aventura del imperio fundado por el jugador. En el momento de crear tu imperio, el usuario se podrá asentar en diversas zonas, lo que condicionará su futuro económico, político y social. Existen varios imperios cercanos al del protagonista, y todas las decisiones que el emperador tome deben estar dirigidas a absorber o superar estos imperios.  
