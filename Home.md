@@ -90,4 +90,6 @@ Están separadas en las que narran la historia (episodios) y en las funciones ne
 ![](https://github.com/aigora/twIQ_2021-anuelometro/blob/master/FOTOS/esquema%20funciones2.png)
 
 ## FORMATO DE IMPRESIÓN 
-Somos conscientes de que es mucho texto el que hay que leer cuando se juega a EGO, y por eso hemos tratado de implementar un lenguaje común tanto para el código, como para lo que se imprime por pantalla. Lo más importante son las tabulaciones (en pantalla), para que el usuario pueda, de un vistazo, encontrar donde estaba leyendo antes de que se actualizase el texto.
+* Somos conscientes de que es mucho texto el que hay que leer cuando se juega a EGO, y por eso hemos tratado de implementar un lenguaje común tanto para el código, como para lo que se imprime por pantalla. 
+* Lo más importante son las tabulaciones (tanto en partida como el código). Para que el usuario pueda encontrar; de un vistazo, donde estaba leyendo antes de que se actualizase el texto, puesto que en determinadas ocasiones, pueden aparecer varios párrafos de mediano o gran tamaño, y es fácil que los novatos se pierdan las primeras partidas.
+* Durante el desarrollo nos planteamos también la opción de programar el juego para que se fuse actualizando la pantalla de vez en cuando (eliminándose así el texto impreso anteriormente, y que ya ha sido leído por el usuario), y así se facilitaría la lectura. Sin embargo, esta opción se descarto, puesto que preferimos que quedasen todas las decisiones a mano, y que si se querían consultar, solo hiciera falta deslizar la pantalla hacia arriba. 
