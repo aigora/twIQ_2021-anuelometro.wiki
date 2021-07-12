@@ -1,10 +1,16 @@
+
+***
 # WIKI E.G.O.
+
+***
+
              (E.G.O ------> Empires Global Offencive)
 ### Descripción rápida del juego
 --------------------------------------------------------------------------------------------------------------------
 * EGO es un RPG (role-playing game) de un solo jugador, basado en conquistar todo El Continente, la tierra donde empieza la aventura del imperio fundado por el jugador. En el momento de crear tu imperio, el usuario se podrá asentar en diversas zonas, lo que condicionará su futuro económico, político y social. Existen varios imperios cercanos al del protagonista, y todas las decisiones que el emperador tome deben estar dirigidas a absorber o superar estos imperios.  
 --------------------------------------------------------------------------------------------------------------------
 
+# Percepción del usuario
 * Al abrir el programa, se ejecuta un menú que ofrece varias opciones: `empezar` a jugar, `salir` del juego , ver `créditos` o `pausar` el juego:
 
 **_[EMPEZAR]_**
@@ -88,6 +94,8 @@ En función de si han forjado la alianza o no tendrán más posibilidades de gan
 * Otra cosa que se consigue con este modelo, es dar la sensación de poder decidir al usuario, y de que la realidad virtual de EL Continente tiene vida propia. Al usuario se le plantea que tiene a 4 imperios cercanos con los que podrá hacer la paz o la guerra. Sin embargo, a la hora de la verdad, las decisiones están algo limitadas, lo que facilita muchísimo la redacción del código. Por ejemplo: La primera batalla, esta redactada de una manera bastante compacta, puesto que se haya aliado o no el usuario con el imperio Alfa, la guerra la tendrá contra el imperio Beta; simplemente, diremos que este último absorbió al primero, en caso de que no exista la alianza. Y en la segunda guerra; siempre se plantea como una batalla masiva contra un enorme imperio creado por la alianza familiar entre los imperio Delta y Gamma. Una gran batalla final para que el usuario se quede con un buen sabor de boca al terminar el juego, tanto si gana como si pierde. 
 * En definitiva, el juego se desarrolla buscando siempre el punto de equilibrio entre ofrecer una buena experiencia al jugador, y no cargar a los programadores con un excesivo trabajo, que aunque no se complicado, puede llegar a ser muy desesperante puesto que encontrar un error en un programa con 800 líneas de código, no se puede comparar con el buscarlo en 2000 líneas; aunque el error sea el más sencillo.
 
+***
+# Estilo de Programación
 * En cuanto al estilo con el que se ha decidido programar el código, se puede decir que ante todo se ha intentado mantener el orden en un programa que ciertamente es bastante lioso por la cantidad de ramas que se abren  al jugar. Y como somos conscientes de ello, decidimos que el código se organizaría de esta manera: 
 ## FUNCIONES
 Están separadas en las que narran la historia (episodios) y en las funciones necesarias para que tanto estos como el resto del programa funcionen. Todas están definidas entre el _struct _y el _main_, y redactadas en la parte final del código. Prácticamente la única funcionalidad que no está fuera del _main_, en forma de función, es el menú inicial; que aunque a priori pueda parecer realmente largo y complejo, en realidad tiene ese aspecto por la funcionalidad de guardar partida y continuarla, que conceptualmente no es excesivamente compleja, pero la ejecución se complica un poco. Existen unas excepciones en los episodios, que son el caso de los número 2 y 4, que son los más sencillos yo requieren de una función específica. 
